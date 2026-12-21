@@ -1,0 +1,3 @@
+# Scan results (normally created in the target repository, ignored here just in case)
+MINI_VULNHUNT_RESULTS_*/
+.DS_Store

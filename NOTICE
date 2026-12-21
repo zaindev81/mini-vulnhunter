@@ -1,0 +1,6 @@
+mini-vulnhunter
+
+This project is a simplified, independently written skill whose workflow
+(Recon -> Forward Hunt -> Disprove -> Report) is inspired by
+VulnHunter by Capital One (https://github.com/capitalone/vulnhunter),
+licensed under the Apache License, Version 2.0.
